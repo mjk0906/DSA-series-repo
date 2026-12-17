@@ -67,3 +67,7 @@ class Solution {
 };
 
 //the TC would be (m+n)log(m+n) for the gap approach, found it on own
+
+//so good to solve these type of questions
+
+//solve both the versions, GFG and leetcode; leetcode one is easier one but GFG needs greater understanding
