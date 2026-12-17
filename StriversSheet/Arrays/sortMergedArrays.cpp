@@ -65,7 +65,7 @@ class Solution {
         
     }
 };
-
+//note the problem
 //the TC would be (m+n)log(m+n) for the gap approach, found it on own
 
 //so good to solve these type of questions
