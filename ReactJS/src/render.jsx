@@ -73,3 +73,7 @@ root.render(
   // </div>
   //we can also use main,article containers also
 )
+
+
+// PROPS IN REACT
+
