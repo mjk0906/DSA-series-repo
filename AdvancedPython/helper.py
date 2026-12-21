@@ -3,7 +3,7 @@ import logging
 logger = logging.getLogger(__name__)
 
 stream_h = logging.StreamHandler()
-file_h = logging.FileHandler('file.log')
+file_h = logging.FileHandler('filesLog.log')
 
 stream_h.setLevel(logging.WARNING)
 file_h.setLevel(logging.ERROR)
@@ -17,3 +17,9 @@ logger.addHandler(file_h)
 
 logger.warning('this is a warning')
 logger.error('this is an error')
+
+# logging.debug('debug')
+# logging.error('errormessage')
+# logging.warning('warningmessage')
+# logging.error('errormessage')
+# logging.critical('criticalmessage')
