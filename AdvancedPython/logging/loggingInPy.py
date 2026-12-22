@@ -2,7 +2,7 @@ import logging
 import logging.config
 
 logging.config.fileConfig('logging.conf')
-logger = logging.getLogger(__name__)
+logger = logging.getLogger(__simpleExample__)
 
 # logging.basicConfig(level=logging.DEBUG ,format='%(asctime)s - %(name)s - %(levelname)s - %(message)s' ,datefmt='%m/%d/%Y %H:%M:%S')
 
