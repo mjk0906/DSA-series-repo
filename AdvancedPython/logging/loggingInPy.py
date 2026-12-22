@@ -26,3 +26,4 @@ logger = logging.getLogger('simpleExample')
 
 #  incase if you want to use a logger such that we import the logging.conf file from outside(no need of basicConfig)
 
+logging.debug('debug notif')
