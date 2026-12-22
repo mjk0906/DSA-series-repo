@@ -73,3 +73,6 @@ logger.addHandler(handler)
 for _ in range(6):
     logger.info('Hello, world!')
     time.sleep(5)
+
+# you can also use python JSON logger, not an issue this lecture was not that clear as of now
+# revise properly
