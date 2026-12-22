@@ -52,7 +52,7 @@ logger.addHandler(handler)
 for _ in range(10000):
     logger.info('Hello, world! SPAM')
 
-
+## time interval based logging
 import logging
 import time
 from logging.handlers import TimedRotatingFileHandler
