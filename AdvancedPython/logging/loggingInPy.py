@@ -5,3 +5,8 @@ logging.basicConfig(level=logging.DEBUG ,format='%(asctime)s - %(name)s - %(leve
 
 # create Handler 
 stream_h = logging.StreamHandler()
+file_h = logging.FileHandler('file.log')
+
+#  level and the format 
+stream_h.setLevel(logging.WARNING)
+file_h.
