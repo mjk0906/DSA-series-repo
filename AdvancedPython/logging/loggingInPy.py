@@ -28,3 +28,22 @@ logger = logging.getLogger('simpleExample')
 #  incase if you want to use a logger such that we import the logging.conf file from outside(no need of basicConfig)
 
 logging.debug('debug notif')
+
+
+import logging
+from logging.handlers import RotatingFileHandler
+
+logger = logging.getLogger(__name__)
+logger.setLevel(logging.INFO)
+
+# Roll over after 2KB, and keep backup logs app.log.1, app.log.2, etc.
+handler = RotatingFileHandler(
+    'app.log',
+    maxBytes=2000,
+    backupCount=5
+)
+
+logger.addHandler(handler)
+
+for _ in range(10000):
+    logger.info('Hello, world!')
