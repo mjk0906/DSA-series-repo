@@ -46,4 +46,4 @@ handler = RotatingFileHandler(
 logger.addHandler(handler)
 
 for _ in range(10000):
-    logger.info('Hello, world!')
+    logger.info('Hello, world! SPAM')
