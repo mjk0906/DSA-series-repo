@@ -2,7 +2,11 @@ import logging
 import logging.config
 from pathlib import Path
 
-logging.config.fileConfig(Path(__file__).with_name('logging.conf'))
+log_file = Path(__file__).with_name('file.log')
+logging.config.fileConfig(
+    Path(__file__).with_name('logging.conf'),
+    defaults={'logfilename': str(log_file)},
+)
 logger = logging.getLogger('simpleExample')
 
 # logging.basicConfig(level=logging.DEBUG ,format='%(asctime)s - %(name)s - %(levelname)s - %(message)s' ,datefmt='%m/%d/%Y %H:%M:%S')
@@ -27,7 +31,7 @@ logger = logging.getLogger('simpleExample')
 
 #  incase if you want to use a logger such that we import the logging.conf file from outside(no need of basicConfig)
 
-logging.debug('debug notif')
+logger.debug('debug notif')
 
 
 import logging
