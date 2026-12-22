@@ -1,7 +1,8 @@
 import logging 
 import logging.config
+from pathlib import Path
 
-logging.config.fileConfig('logging.conf')
+logging.config.fileConfig(Path(__file__).with_name('logging.conf'))
 logger = logging.getLogger('simpleExample')
 
 # logging.basicConfig(level=logging.DEBUG ,format='%(asctime)s - %(name)s - %(levelname)s - %(message)s' ,datefmt='%m/%d/%Y %H:%M:%S')
