@@ -48,6 +48,7 @@ print(userJSON)
 user = json.loads(userJSON)
 print(user)
 
+# decode this custom dict created from JSON now
 def decode_user(dct):
     if User.__name__ in dct :
         return User(name = dct['name'],age = dct['age'])
@@ -57,4 +58,3 @@ user = json.loads(userJSON,object_hook= decode_user) # back to dict but with a f
 print(type(user))
 print(user.name)
 print(user.age)
-    
