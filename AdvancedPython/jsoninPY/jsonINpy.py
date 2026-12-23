@@ -15,3 +15,13 @@ with output_file.open('w', encoding='utf-8') as file:
 
 person = json.loads(personJSON)
 print(person)
+
+#class to JSON
+
+class User :
+    def __init__(self,name,age):
+        self.name = name 
+        self.age = age
+
+user = User('Max',21)
+userJSON = json.dumps(user)
