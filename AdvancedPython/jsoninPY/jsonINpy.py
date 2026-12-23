@@ -23,6 +23,10 @@ class User :
         self.name = name 
         self.age = age
 
-
+def encode_user(o):
+    if isinstance(o,User):
+        return {'name': o.name,'age': o.age, o.__class__.__name__: True}
+    else :
+        raise TypeError('not JSON serializable')
 user = User('Max',21)
 userJSON = json.dumps(user)
