@@ -50,4 +50,11 @@ print(user)
 
 def decode_user(dct):
     if User.__name__ in dct :
-        return User(name = dct['name'])
+        return User(name = dct['name'],age = dct['age'])
+    return dct 
+
+user = json.loads(userJSON,object_hook= decode_user)
+print(type(user))
+print(user.name)
+print(user.age)
+    
