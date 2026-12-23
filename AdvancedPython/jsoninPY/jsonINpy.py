@@ -53,7 +53,7 @@ def decode_user(dct):
         return User(name = dct['name'],age = dct['age'])
     return dct 
 
-user = json.loads(userJSON,object_hook= decode_user)
+user = json.loads(userJSON,object_hook= decode_user) # back to dict but with a format to understand the data
 print(type(user))
 print(user.name)
 print(user.age)
