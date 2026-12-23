@@ -25,7 +25,7 @@ print(a)
 
 ##name,size also can be given to print the list
 
-a = random.sample(myList)
+a = random.sample(myList,3)
 print(a)
 
 a = secrets.randbelow(10)
@@ -40,3 +40,7 @@ print(a)
 a = np.random.randint(1,10,(3,4))
 print(a)
 
+arr = np.array(a)
+print(arr)
+np.random.shuffle(arr)
+print(arr)
