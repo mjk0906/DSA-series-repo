@@ -50,3 +50,4 @@ arr = np.array(a)
 print(arr)
 np.random.shuffle(arr)
 print(arr)
+ 
