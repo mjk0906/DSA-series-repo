@@ -37,6 +37,11 @@ print(a)
 a = secrets.choice(myList)
 print(a)
 
+np.random.seed(1)
+a = np.random.randint(1,10,(3,4))
+print(a)
+
+np.random.seed(1)
 a = np.random.randint(1,10,(3,4))
 print(a)
 
