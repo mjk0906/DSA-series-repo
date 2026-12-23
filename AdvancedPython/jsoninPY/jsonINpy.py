@@ -47,3 +47,7 @@ print(userJSON)
 #back to original (dct) now
 user = json.loads(userJSON)
 print(user)
+
+def decode_user(dct):
+    if User.__name__ in dct :
+        return User(name = dct)
