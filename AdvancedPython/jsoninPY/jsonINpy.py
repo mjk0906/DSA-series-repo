@@ -23,5 +23,6 @@ class User :
         self.name = name 
         self.age = age
 
+
 user = User('Max',21)
 userJSON = json.dumps(user)
