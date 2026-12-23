@@ -11,4 +11,7 @@ output_file = Path(__file__).with_name('person.json')
 with output_file.open('w', encoding='utf-8') as file:
     json.dump(person, file, indent=4)
 
-#
+#from JSON to string or dict
+
+person = json.loads(personJSON)
+print(person)
