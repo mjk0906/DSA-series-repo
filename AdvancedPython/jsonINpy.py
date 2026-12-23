@@ -4,9 +4,11 @@ from pathlib import Path
 person = {"name" : "John","age" : 35, "city":"New York","hasChildren" : True,"Plural": False}
 
 personJSON = json.dumps(person, indent=4)
-
+# string or dict to JSON
 print(personJSON)
-
+#JSON file output
 output_file = Path(__file__).with_name('person.json')
 with output_file.open('w', encoding='utf-8') as file:
     json.dump(person, file, indent=4)
+
+#
