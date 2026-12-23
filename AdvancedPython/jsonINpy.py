@@ -5,3 +5,6 @@ person = {"name" : "John","age" : 35, "city":"New York","hasChildren" : True,"Pl
 personJSON = json.dumps(person, indent=4)
 
 print(personJSON)
+
+with open('person.json','w') as file :
+    json.dumps(personJSON)
