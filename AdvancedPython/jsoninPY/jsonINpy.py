@@ -50,4 +50,4 @@ print(user)
 
 def decode_user(dct):
     if User.__name__ in dct :
-        return User(name = dct)
+        return User(name = dct['name'])
