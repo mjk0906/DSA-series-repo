@@ -19,7 +19,7 @@ print(a)
 a = random.normalvariate(2,0.33)
 print(a)
 
-myList = ['A','B','C','D','E','F','G','H','I','J','K']
+myList = ["A","B","C","D","E"]
 a = random.choice(myList)
 print(a)
 
@@ -34,7 +34,7 @@ print(a)
 a = secrets.randbits(5)
 print(a)
 
-a= secrets(myList)
+a = secrets.choice(myList)
 print(a)
 
 a = np.random.randint(1,10,(3,4))
