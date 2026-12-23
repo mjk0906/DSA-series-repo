@@ -7,4 +7,4 @@ personJSON = json.dumps(person, indent=4)
 print(personJSON)
 
 with open('person.json','w') as file :
-    json.dumps(personJSON)
+    json.dump(person, file, indent=4)
