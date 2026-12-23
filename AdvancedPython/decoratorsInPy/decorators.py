@@ -1,6 +1,6 @@
 def start_end_decorator(func):
 
-    def wrapper(*args,**kwargs):
+    def wrapper(*args, **kwargs):
         print('start')
         func(*args,**kwargs)
         print('end')
