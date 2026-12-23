@@ -44,3 +44,6 @@ class UserEncoder(JSONEncoder):
 # userJSON = json.dumps(user, cls=UserEncoder) but now not needed 
 userJSON = UserEncoder().encode(user)
 print(userJSON)
+#back to original (dct) now
+user = json.loads(userJSON)
+print(user)
