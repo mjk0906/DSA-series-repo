@@ -1,8 +1,8 @@
 def start_end_decorator(func):
 
-    def wrapper():
+    def wrapper(*args,**kwargs):
         print('start')
-        func()
+        func(*args,**kwargs)
         print('end')
     return wrapper()
 
@@ -11,3 +11,10 @@ name = 'Jason'
 def print_name():
     print(name)
 
+@start_end_decorator
+def add5(x):
+    return x+5
+
+added = add5(10)
+
+print(added)
