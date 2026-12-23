@@ -1,4 +1,7 @@
 import random
+import secrets
+import numpy as np
+
 
 a = random.random()
 print(a)
@@ -16,7 +19,24 @@ print(a)
 a = random.normalvariate(2,0.33)
 print(a)
 
-myList = ['A','B',
-          C]
-a = random.choice()
+myList = ['A','B','C','D','E','F','G','H','I','J','K']
+a = random.choice(myList)
 print(a)
+
+##name,size also can be given to print the list
+
+a = random.sample(myList)
+print(a)
+
+a = secrets.randbelow(10)
+print(a)
+
+a = secrets.randbits(5)
+print(a)
+
+a= secrets(myList)
+print(a)
+
+a = np.random.randint(1,10,(3,4))
+print(a)
+
