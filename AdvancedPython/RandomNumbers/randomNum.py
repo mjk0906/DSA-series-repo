@@ -44,6 +44,7 @@ print(a)
 np.random.seed(1)
 a = np.random.randint(1,10,(3,4))
 print(a)
+# both will have same output
 
 arr = np.array(a)
 print(arr)
