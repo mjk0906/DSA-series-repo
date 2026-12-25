@@ -51,5 +51,14 @@ class CountCalls :
 
     def __call__(self, *args, **kwargs):
         self.num_calls+= 1
-        print('This is executed {self.num_calls} times')
-        
+        print(f'This is executed {self.num_calls} times')
+        return self.func(*args,**kwargs)
+
+@CountCalls
+def SayHello():
+    print('Hello')
+
+SayHello()
+SayHello()
+SayHello()
+SayHello()
