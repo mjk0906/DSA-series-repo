@@ -17,4 +17,7 @@ print(value)
 # basically we can use the function as an iterable without a loop 
 #  they also have some default iterables
 
-print(sum(g))
+print(sum(g))  #this would return the remaining sum -> 0
+# but as we run the generator , the values vanish
+
+print(sorted(g))
