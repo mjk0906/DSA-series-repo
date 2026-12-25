@@ -30,7 +30,12 @@ def repeat(num_times):
         def wrapper(*args,**kwargs):
             for _ in range(num_times):
                 result = func(*args,**kwargs)
+            return result 
+        return wrapper 
+    return decorator_repeat
 
 @repeat(num_times=3)
-def great(name):
-    print('Hello {name}')
+def greet(name):
+    print(f'Hello {name}')
+
+greet('Jay')
