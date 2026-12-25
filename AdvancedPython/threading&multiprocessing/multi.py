@@ -7,7 +7,6 @@ def squares(num):
         i*i
         time.sleep(0.1)
 
-if __name__ == '__main__':
     processes = []
     num_processes = os.cpu_count() or 1
 
