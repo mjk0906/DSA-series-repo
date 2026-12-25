@@ -14,4 +14,7 @@ print(value)
 value = next(g)
 print(value)
 
-# basically we can 
+# basically we can use the function as an iterable without a loop 
+#  they also have some default iterables
+
+print(sum(g))
