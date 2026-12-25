@@ -3,3 +3,13 @@ def myGen():
     yield 2 
     yield 3 
 
+g = myGen()
+
+value = next(g)
+print(value)
+
+value = next(g)
+print(value)
+
+value = next(g)
+print(value)
