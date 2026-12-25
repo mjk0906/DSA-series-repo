@@ -50,4 +50,6 @@ class CountCalls :
         self.num_calls = 0
 
     def __call__(self, *args, **kwargs):
-        l;
+        self.num_calls+= 1
+        print('This is executed {self.num_calls} times')
+        
