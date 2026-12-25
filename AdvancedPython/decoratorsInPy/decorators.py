@@ -21,11 +21,16 @@ print_name()
 added = add5(10)
 print(added)
 
-print(help(add5))
-print(add5.__name__)
+# print(help(add5))
+# print(add5.__name__)
 
 def repeat(num_times):
     def decorator_repeat(func):
-        
+        @functools.wraps(func)
+        def wrapper(*args,**kwargs):
+            for _ in range(num_times):
+                result = func(*args,**kwargs)
 
 @repeat(num_times=3)
+def great(name):
+    print('Hello {name}')
