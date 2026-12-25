@@ -40,5 +40,14 @@ def greet(name):
 
 greet('Jay')
 
-@debug 
-@start_end_decorator
+
+# CLass Decorators
+
+class CountCalls :
+
+    def __init__(self,func):
+        self.func = func
+        self.num_calls = 0
+
+    def __call__(self, *args, **kwargs):
+        
