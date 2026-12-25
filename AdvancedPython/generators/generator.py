@@ -1,3 +1,5 @@
+import sys
+
 def myGen():
     yield 1
     yield 2 
@@ -45,8 +47,9 @@ def firstn(n):
         num+=1 
     return nums
 
-myList = firstn(10)
-print(sum(myList))
+myList = firstn(100000)
+# print(sum(myList))
+print(sys.getsizeof(myList))
 
 def firstn_gen(n):
     num = 0 
@@ -54,7 +57,8 @@ def firstn_gen(n):
         yield num 
         num+=1
 
-print(sum(firstn_gen(10)))
+print(sys.getsizeof(firstn_gen(100000)))
 
 # both print the same thing but generator doesnt need an extra list to print the same output or deliver the same output
+# just see the size difference that is the power of generators
 
