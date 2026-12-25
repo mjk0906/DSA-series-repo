@@ -13,7 +13,7 @@ if __name__ == '__main__':
 
     # create processes
     for _ in range(num_processes):
-        p = Process(target=squares, args=(100))
+        p = Process(target=squares, args=(100,))
         processes.append(p)
 
     # start and wait for all processes
