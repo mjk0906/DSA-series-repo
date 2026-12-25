@@ -39,3 +39,6 @@ def greet(name):
     print(f'Hello {name}')
 
 greet('Jay')
+
+@debug 
+@start_end_decorator
