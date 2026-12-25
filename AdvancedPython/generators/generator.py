@@ -34,3 +34,27 @@ print(next(cd))
 print(next(cd))
 print(next(cd))
 print(next(cd))
+
+# generator vs function 
+
+def firstn(n):
+    num = 0
+    nums = []
+    while num < n :
+        nums.append(num)
+        num+=1 
+    return nums
+
+myList = firstn(10)
+print(sum(myList))
+
+def firstn_gen(n):
+    num = 0 
+    while num < n :
+        yield num 
+        num+=1
+
+print(sum(firstn_gen(10)))
+
+# both print the same thing but generator doesnt need an extra list to print the same output or deliver the same output
+
