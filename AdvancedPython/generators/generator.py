@@ -13,3 +13,5 @@ print(value)
 
 value = next(g)
 print(value)
+
+# basically we can 
