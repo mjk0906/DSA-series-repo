@@ -10,4 +10,5 @@ def squares(num):
 
 # create processes 
 for i in range(num_processes):
-    p = Process(target=squares)
+    p = Process(target=squares, args= (100))
+    processes.append(p)
